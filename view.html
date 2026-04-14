@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Complaints</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Complaint Registration System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="register.html">Register Complaint</a>
+            <a href="view.html">View Complaints</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>All Registered Complaints</h2>
+            <p>Below is the list of complaints submitted through the portal.</p>
+
+            <!--
+                TABLE: HTML table to display complaints
+                thead, tbody, tr, th, td are all syllabus table elements
+                The tbody rows are filled by JavaScript
+            -->
+            <table id="complaintsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Subject</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- JavaScript will insert rows here using DOM manipulation -->
+                </tbody>
+            </table>
+
+            <p id="noData" style="display:none;">No complaints registered yet. <a href="register.html">Register one now</a></p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Complaint Registration System &copy; 2025 | VTU Web Technology Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

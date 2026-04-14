@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Complaint</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Complaint Registration System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="register.html">Register Complaint</a>
+            <a href="view.html">View Complaints</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Register a New Complaint</h2>
+
+            <!--
+                FORM: HTML form element
+                onsubmit calls validateForm() from script.js
+                return false prevents page refresh if validation fails
+            -->
+            <form id="complaintForm" onsubmit="return validateForm()">
+
+                <!-- Text input -->
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                    <!-- span used by JS to show error messages -->
+                    <span class="error" id="nameError"></span>
+                </div>
+
+                <!-- Email input -->
+                <div class="form-group">q
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <span class="error" id="emailError"></span>
+                </div>
+
+                <!-- Tel input -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+
+                <!-- Select dropdown -->
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category">
+                        <option value="">-- Select Category --</option>
+                        <option value="Infrastructure">Infrastructure</option>
+                        <option value="Water Supply">Water Supply</option>
+                        <option value="Electricity">Electricity</option>
+                        <option value="Sanitation">Sanitation</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error" id="categoryError"></span>
+                </div>
+
+                <!-- Text input for subject -->
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" placeholder="Brief subject of your complaint">
+                    <span class="error" id="subjectError"></span>
+                </div>
+
+                <!-- Textarea for detailed description -->
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" rows="4" placeholder="Describe your complaint in detail..."></textarea>
+                    <span class="error" id="descriptionError"></span>
+                </div>
+
+                <!-- Radio buttons for priority -->
+                <div class="form-group">
+                    <label>Priority *</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="priority" value="Low"> Low</label>
+                        <label><input type="radio" name="priority" value="Medium"> Medium</label>
+                        <label><input type="radio" name="priority" value="High"> High</label>
+                    </div>
+                    <span class="error" id="priorityError"></span>
+                </div>
+
+                <!-- Checkbox -->
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="agree">
+                        I confirm that the above information is correct *
+                    </label>
+                    <span class="error" id="agreeError"></span>
+                </div>
+
+                <!-- Submit button -->
+                <button type="submit" class="btn">Submit Complaint</button>
+
+            </form>
+
+            <!-- Success message box, hidden by default, shown by JS -->
+            <div id="successMessage" class="success-box" style="display:none;">
+                Complaint registered successfully! <a href="view.html">View all complaints</a>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Complaint Registration System &copy; 2025 | VTU Web Technology Project</p>
+    </footer>
+
+    <!-- Linking external JS file — placed at bottom so HTML loads first -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

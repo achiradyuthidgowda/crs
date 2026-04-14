@@ -1,0 +1,266 @@
+/* ===========================
+   EXTERNAL CSS STYLESHEET
+   Covers: Selectors, Box Model,
+   Text Styling, Layout, Cascade
+   =========================== */
+
+
+/* --- UNIVERSAL SELECTOR --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* box model: includes padding & border in width */
+}
+
+
+/* --- ELEMENT SELECTOR --- */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+
+/* --- HEADER --- */
+header {
+    background-color: #1a5276;  /* dark blue */
+    color: white;
+    padding: 20px 40px;         /* box model: padding */
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;        /* box model: margin */
+}
+
+
+/* --- NAV --- */
+nav a {
+    color: #aed6f1;
+    text-decoration: none;
+    margin-right: 20px;         /* box model: margin between links */
+    font-size: 15px;
+}
+
+/* PSEUDO-CLASS SELECTOR: style on hover */
+nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+/* --- MAIN CONTENT AREA --- */
+main {
+    max-width: 900px;
+    margin: 30px auto;          /* centers the main content */
+    padding: 0 20px;
+}
+
+
+/* --- SECTION --- */
+section {
+    background-color: white;
+    padding: 30px;              /* box model: padding */
+    margin-bottom: 30px;        /* box model: margin */
+    border: 1px solid #dce1e7;  /* box model: border */
+    border-radius: 6px;
+}
+
+section h2 {
+    font-size: 22px;
+    color: #1a5276;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #1a5276; /* decorative border */
+    padding-bottom: 8px;
+}
+
+
+/* --- HERO SECTION --- */
+.hero {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #eaf4fb;
+    border: 1px solid #aed6f1;
+}
+
+.hero h2 {
+    font-size: 26px;
+    color: #1a5276;
+    margin-bottom: 10px;
+    border-bottom: none;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+/* --- BUTTONS: class selector --- */
+.btn {
+    display: inline-block;
+    background-color: #1a5276;
+    color: white;
+    padding: 10px 22px;         /* box model: padding */
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background-color: #154360;
+}
+
+/* Outline variant using multiple class selectors */
+.btn.btn-outline {
+    background-color: white;
+    color: #1a5276;
+    border: 2px solid #1a5276;
+}
+
+.btn.btn-outline:hover {
+    background-color: #eaf4fb;
+}
+
+
+/* --- FEATURE CARDS --- */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* CLASS SELECTOR */
+.feature-card {
+    background-color: #eaf4fb;
+    border: 1px solid #aed6f1;
+    border-radius: 6px;
+    padding: 20px;              /* box model: padding */
+    flex: 1;
+    min-width: 200px;
+}
+
+.feature-card h3 {
+    color: #1a5276;
+    margin-bottom: 8px;
+}
+
+
+/* --- FORM STYLES --- */
+.form-group {
+    margin-bottom: 18px;        /* box model: margin between form fields */
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* ID SELECTOR for specific element */
+#complaintForm input,
+#complaintForm select,
+#complaintForm textarea {
+    width: 100%;
+    padding: 9px 12px;          /* box model: padding inside inputs */
+    border: 1px solid #cccccc;  /* box model: border */
+    border-radius: 4px;
+    font-size: 15px;
+    background-color: #fafafa;
+}
+
+#complaintForm input:focus,
+#complaintForm select:focus,
+#complaintForm textarea:focus {
+    border-color: #1a5276;
+    outline: none;
+    background-color: #fff;
+}
+
+.radio-group label {
+    display: inline-block;
+    margin-right: 20px;
+    font-weight: normal;
+}
+
+
+/* --- ERROR & SUCCESS MESSAGES --- */
+
+/* CLASS SELECTOR */
+.error {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 4px;
+}
+
+.success-box {
+    background-color: #d4efdf;
+    color: #1e8449;
+    border: 1px solid #1e8449;
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.success-box a {
+    color: #1a5276;
+}
+
+
+/* --- TABLE STYLES --- */
+table {
+    width: 100%;
+    border-collapse: collapse;  /* removes double borders */
+    margin-top: 15px;
+}
+
+/* ELEMENT + DESCENDANT SELECTOR */
+table th {
+    background-color: #1a5276;
+    color: white;
+    padding: 12px 15px;         /* box model: padding in table cells */
+    text-align: left;
+    font-size: 14px;
+}
+
+table td {
+    padding: 10px 15px;         /* box model: padding */
+    border-bottom: 1px solid #dce1e7;
+    font-size: 14px;
+}
+
+/* PSEUDO-CLASS SELECTOR: alternate row coloring */
+table tr:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+table tr:hover {
+    background-color: #eaf4fb;
+}
+
+
+/* --- ABOUT PAGE TABLE --- */
+#techTable th {
+    background-color: #2980b9;
+}
+
+
+/* --- FOOTER --- */
+footer {
+    background-color: #154360;
+    color: #aed6f1;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+    margin-top: 40px;
+}
